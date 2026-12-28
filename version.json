@@ -1,0 +1,14 @@
+{
+  "version": "1.0.6",
+  "installer": "HPC_PDF_Reader_Setup_1.0.6.exe",
+  "date": "28/12/2026",
+  "notes": [
+    "Quét xoá vùng (D): xoá cùng vị trí ở nhiều trang một lần",
+    "Copy (S): quét vùng rồi chọn Chữ / Bảng / Ảnh / PNG xoá nền / Lưu ảnh",
+    "Dán ảnh, chữ ký, con dấu vào trang (Ctrl+V), kéo riêng ảnh đã dán (M)",
+    "In: nhớ máy in, khổ giấy, hướng, cỡ in theo từng file",
+    "Nhẹ bộ nhớ và nhanh hơn với bản vẽ lớn",
+    "Sửa lỗi: huỷ Nén không còn ghi đè file gốc, tab trùng tên, chọn dim, dán PNG vào Word"
+  ],
+  "sha256": "3b28b47a7569a4d2a32843f5eb90185e29ae3d1be1dd4dad9b27dfe2267d9d57"
+}
